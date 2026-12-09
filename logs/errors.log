@@ -1,0 +1,18 @@
+2026-11-15 13:55:38,929 | ERROR | Cannot divide 1.2 by zero
+Traceback (most recent call last):
+  File "/home/ruslan/projects/training-skills/main.py", line 46, in divide
+    result = a / b
+             ~~^~~
+ZeroDivisionError: division by zero
+2026-11-15 13:58:54,659 | ERROR | Cannot divide 1.2 by zero
+Traceback (most recent call last):
+  File "/home/ruslan/projects/training-skills/main.py", line 54, in divide
+    result = a / b
+             ~~^~~
+ZeroDivisionError: division by zero
+2026-11-17 01:13:59,862 | ERROR | Cannot divide 1.0 by zero
+Traceback (most recent call last):
+  File "/home/ruslan/projects/training-skills/main.py", line 86, in divide
+    result = a / b
+             ~~^~~
+ZeroDivisionError: division by zero
