@@ -136,4 +136,3 @@ try:
 except ValueError:
     pass
 # items остался [1, 2, 3, 4]
-хуй
